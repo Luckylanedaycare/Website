@@ -57,6 +57,22 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // Lucky Lane rainbow colors
+        rainbow: {
+          red: "hsl(var(--rainbow-red))",
+          orange: "hsl(var(--rainbow-orange))",
+          yellow: "hsl(var(--rainbow-yellow))",
+          green: "hsl(var(--rainbow-green))",
+          blue: "hsl(var(--rainbow-blue))",
+          purple: "hsl(var(--rainbow-purple))",
+        },
+        // Soft pastel colors
+        soft: {
+          pink: "hsl(var(--soft-pink))",
+          blue: "hsl(var(--soft-blue))",
+          green: "hsl(var(--soft-green))",
+          yellow: "hsl(var(--soft-yellow))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -84,6 +100,10 @@ export default {
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "fade-in": "fade-in 0.3s ease-out",
+        "scale-in": "scale-in 0.2s ease-out",
+        "bounce-in": "bounce-in 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55)",
+        "float-gentle": "float-gentle 6s ease-in-out infinite",
       },
     },
   },

@@ -2,41 +2,88 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
+/* Lucky Lane Early Childhood - Design System
+All colors MUST be HSL. Rainbow theme with child-friendly aesthetics.
 */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Base colors - soft and welcoming */
+    --background: 340 50% 98%;
+    --foreground: 240 15% 25%;
 
+    /* Card system - soft pastels */
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 240 15% 25%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 240 15% 25%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Primary - warm daycare blue */
+    --primary: 210 100% 45%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Secondary - soft pink like form */
+    --secondary: 340 30% 92%;
+    --secondary-foreground: 240 15% 25%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Muted tones */
+    --muted: 340 25% 95%;
+    --muted-foreground: 240 10% 50%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Accent - playful green */
+    --accent: 150 60% 50%;
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    /* Rainbow brand colors */
+    --rainbow-red: 0 85% 60%;
+    --rainbow-orange: 25 95% 55%;
+    --rainbow-yellow: 50 100% 60%;
+    --rainbow-green: 120 60% 50%;
+    --rainbow-blue: 210 100% 56%;
+    --rainbow-purple: 280 70% 60%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    /* Soft pastels for sections */
+    --soft-pink: 340 40% 94%;
+    --soft-blue: 210 50% 94%;
+    --soft-green: 150 40% 92%;
+    --soft-yellow: 50 60% 92%;
 
-    --radius: 0.5rem;
+    /* System colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 340 20% 88%;
+    --input: 0 0% 100%;
+    --ring: 210 100% 45%;
+
+    /* Beautiful gradients for daycare theme */
+    --gradient-rainbow: linear-gradient(135deg, 
+      hsl(var(--rainbow-red)), 
+      hsl(var(--rainbow-orange)), 
+      hsl(var(--rainbow-yellow)), 
+      hsl(var(--rainbow-green)), 
+      hsl(var(--rainbow-blue)), 
+      hsl(var(--rainbow-purple)));
+    
+    --gradient-hero: linear-gradient(135deg, 
+      hsl(var(--soft-pink)), 
+      hsl(var(--soft-blue)));
+    
+    --gradient-warm: linear-gradient(135deg, 
+      hsl(var(--rainbow-orange)), 
+      hsl(var(--rainbow-yellow)));
+
+    /* Shadows with brand colors */
+    --shadow-soft: 0 4px 20px hsl(var(--primary) / 0.1);
+    --shadow-colorful: 0 8px 30px hsl(var(--rainbow-blue) / 0.2);
+    --shadow-warm: 0 6px 25px hsl(var(--rainbow-orange) / 0.15);
+
+    /* Animation variables */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --bounce-gentle: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 1rem;
 
     --sidebar-background: 0 0% 98%;
 
@@ -101,5 +148,91 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  /* Rainbow text effect for brand */
+  .text-rainbow {
+    background: var(--gradient-rainbow);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% auto;
+    animation: rainbow-flow 3s linear infinite;
+  }
+
+  /* Hero section styling */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  /* Warm gradient for CTAs */
+  .warm-gradient {
+    background: var(--gradient-warm);
+  }
+
+  /* Floating animation for elements */
+  .float-gentle {
+    animation: float-gentle 6s ease-in-out infinite;
+  }
+
+  /* Interactive hover effects */
+  .hover-lift {
+    transition: var(--transition-smooth);
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-colorful);
+  }
+
+  /* Custom shadows */
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-warm {
+    box-shadow: var(--shadow-warm);
+  }
+
+  .shadow-colorful {
+    box-shadow: var(--shadow-colorful);
+  }
+}
+
+@layer utilities {
+  /* Keyframe animations */
+  @keyframes rainbow-flow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  @keyframes float-gentle {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes bounce-in {
+    0% {
+      opacity: 0;
+      transform: scale(0.3) translateY(100px);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+    70% {
+      transform: scale(0.9);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  .animate-bounce-in {
+    animation: bounce-in 0.8s var(--bounce-gentle);
   }
 }
