@@ -7,10 +7,10 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navItems = [
-    { name: 'Home', href: '#home' },
+    { name: 'Home', href: '/' },
     { name: 'About', href: '#about' },
     { name: 'Programs', href: '#programs' },
-    { name: 'Admissions', href: '#admissions' },
+    { name: 'Admissions', href: '/admissions' },
     { name: 'Gallery', href: '#gallery' },
     { name: 'Contact', href: '#contact' },
   ];
@@ -49,7 +49,10 @@ const Header = () => {
               <Phone className="w-4 h-4 mr-2" />
               Call Us
             </Button>
-            <Button className="warm-gradient text-white hover-lift">
+            <Button 
+              className="warm-gradient text-white hover-lift"
+              onClick={() => window.location.href = '/admissions'}
+            >
               Admission Form
             </Button>
           </div>
@@ -82,7 +85,10 @@ const Header = () => {
                   <Phone className="w-4 h-4 mr-2" />
                   Call Us
                 </Button>
-                <Button className="w-full warm-gradient text-white">
+                <Button 
+                  className="w-full warm-gradient text-white"
+                  onClick={() => window.location.href = '/admissions'}
+                >
                   Admission Form
                 </Button>
               </div>
