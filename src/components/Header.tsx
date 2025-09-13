@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, X, Phone } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import logoImage from '@/assets/logo.png';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -20,8 +21,8 @@ const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-gradient-to-br from-rainbow-red via-rainbow-yellow to-rainbow-blue rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-lg">🧸</span>
+            <div className="w-12 h-12 rounded-full overflow-hidden">
+              <img src={logoImage} alt="Lucky Lane Early Childhood Logo" className="w-full h-full object-cover" />
             </div>
             <div>
               <h1 className="text-xl font-bold text-rainbow">Lucky Lane</h1>
