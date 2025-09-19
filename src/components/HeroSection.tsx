@@ -1,36 +1,33 @@
-import { ArrowRight, Star, Shield, Heart } from 'lucide-react';
+import { ArrowRight, Star, Shield, Heart, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import heroImage from '@/assets/hero-children.jpg';
 
 const HeroSection = () => {
   return (
-    <section id="home" className="pt-24 pb-16 hero-gradient">
+    <section id="home" className="pt-24 pb-16 hero-gradient min-h-screen flex items-center">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
           <div className="space-y-8 animate-bounce-in">
-            <div className="space-y-4">
-              <div className="inline-flex items-center space-x-2 bg-soft-yellow px-4 py-2 rounded-full">
-                <Star className="w-4 h-4 text-rainbow-orange" />
-                <span className="text-sm font-medium text-foreground">Trusted by 500+ Families</span>
-              </div>
-              
-              <h1 className="text-4xl md:text-6xl font-bold leading-tight">
+            <div className="space-y-6">
+              <h1 className="text-4xl md:text-6xl font-bold leading-tight fade-in-delay-1 text-center lg:text-left">
                 <span className="text-rainbow">Safe, Happy & Cared for</span>
                 <br />
                 <span className="text-foreground">Every Single Day</span>
               </h1>
               
-              <p className="text-lg text-muted-foreground max-w-lg">
+              <p className="text-lg text-muted-foreground max-w-2xl mx-auto lg:mx-0 text-center lg:text-left fade-in-delay-2 leading-relaxed">
                 At Lucky Lane Early Childhood, we provide a nurturing environment where your child grows, 
                 learns, and develops essential life skills through play-based learning and loving care.
+                With the trust of families in our community, we are fully committed to fostering child growth 
+                and development through our dedicated service.
               </p>
             </div>
 
             {/* Quick Stats */}
-            <div className="flex flex-wrap gap-8">
-              <div className="flex items-center space-x-3">
-                <div className="w-12 h-12 bg-soft-blue rounded-full flex items-center justify-center">
+            <div className="flex flex-wrap gap-8 fade-in-delay-3">
+              <div className="flex items-center space-x-3 hover-scale">
+                <div className="w-12 h-12 bg-soft-blue rounded-full flex items-center justify-center pulse-gentle">
                   <Shield className="w-6 h-6 text-rainbow-blue" />
                 </div>
                 <div>
@@ -39,8 +36,8 @@ const HeroSection = () => {
                 </div>
               </div>
               
-              <div className="flex items-center space-x-3">
-                <div className="w-12 h-12 bg-soft-green rounded-full flex items-center justify-center">
+              <div className="flex items-center space-x-3 hover-scale">
+                <div className="w-12 h-12 bg-soft-green rounded-full flex items-center justify-center pulse-gentle">
                   <Heart className="w-6 h-6 text-rainbow-green" />
                 </div>
                 <div>
@@ -51,14 +48,14 @@ const HeroSection = () => {
             </div>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="warm-gradient text-white hover-lift shadow-warm">
-                Apply for Admission
-                <ArrowRight className="ml-2 w-5 h-5" />
-              </Button>
-              
-              <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">
-                Schedule a Visit
+            <div className="flex flex-col sm:flex-row gap-4 fade-in-delay-4">
+              <Button 
+                onClick={() => window.open('https://wa.me/919052943076', '_blank')}
+                size="lg" 
+                className="warm-gradient text-white hover-lift hover-glow group"
+              >
+                <MessageCircle className="w-5 h-5 mr-2 group-hover:scale-110 transition-transform" />
+                WhatsApp Us
               </Button>
             </div>
 
@@ -69,8 +66,8 @@ const HeroSection = () => {
                 <p className="text-muted-foreground">Call us now</p>
               </div>
               <div className="text-sm">
-                <p className="font-semibold text-foreground">⏰ Mon - Sat</p>
-                <p className="text-muted-foreground">7:00 AM - 7:00 PM</p>
+                <p className="font-semibold text-foreground">⏰ Monday - Friday</p>
+                <p className="text-muted-foreground">9:00 AM - 5:00 PM</p>
               </div>
             </div>
           </div>

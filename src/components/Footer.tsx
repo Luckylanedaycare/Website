@@ -1,19 +1,22 @@
-import { MapPin, Phone, Mail, Clock, Facebook, Instagram, Youtube } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, Facebook, Instagram, Youtube, FileText } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { useState } from 'react';
+import AdmissionModal from '@/components/AdmissionModal';
 
 const Footer = () => {
+  const [isAdmissionModalOpen, setIsAdmissionModalOpen] = useState(false);
+  
   const quickLinks = [
     { name: 'About Us', href: '#about' },
     { name: 'Programs', href: '#programs' },
-    { name: 'Admissions', href: '#admissions' },
-    { name: 'Gallery', href: '#gallery' },
+    { name: 'Guidelines', href: '#guidelines' },
   ];
 
   const policies = [
-    { name: 'Safety Policy', href: '#' },
-    { name: 'Health Guidelines', href: '#' },
-    { name: 'Pickup Policy', href: '#' },
-    { name: 'Food Policy', href: '#' },
+    { name: 'Food Policy', href: '#guidelines' },
+    { name: 'Pickup Policy', href: '#guidelines' },
+    { name: 'Safety Policy', href: '#guidelines' },
+    { name: 'Communication Policy', href: '#guidelines' },
   ];
 
   return (
@@ -42,9 +45,9 @@ const Footer = () => {
               <div className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 mt-0.5 text-rainbow-blue" />
                 <div className="text-sm">
-                  <p className="font-medium">H No.1166, Ground Floor</p>
+                  <p className="font-medium">H No. 1166, Ground Floor</p>
                   <p className="opacity-80">Near Mithila Nagar, Pragathi Nagar</p>
-                  <p className="opacity-80">Medchal-Malkajgiri, T.S- 500090</p>
+                  <p className="opacity-80">Medchal-Malkajgiri, T.S. 500090</p>
                 </div>
               </div>
 
@@ -52,7 +55,7 @@ const Footer = () => {
                 <Phone className="w-5 h-5 text-rainbow-green" />
                 <div className="text-sm">
                   <p className="font-medium">9052943076 / 9392243076</p>
-                  <p className="opacity-80">Landline: 040 4539 0602</p>
+                  <p className="opacity-80">WhatsApp: +91 96520 43076</p>
                 </div>
               </div>
 
@@ -64,8 +67,8 @@ const Footer = () => {
               <div className="flex items-center space-x-3">
                 <Clock className="w-5 h-5 text-rainbow-purple" />
                 <div className="text-sm">
-                  <p className="font-medium">Monday - Saturday</p>
-                  <p className="opacity-80">7:00 AM - 7:00 PM</p>
+                  <p className="font-medium">Monday - Friday</p>
+                  <p className="opacity-80">9:00 AM - 5:00 PM</p>
                 </div>
               </div>
             </div>
@@ -87,11 +90,6 @@ const Footer = () => {
               ))}
             </ul>
 
-            <div className="mt-6">
-              <Button className="warm-gradient text-white hover-lift">
-                Apply Now
-              </Button>
-            </div>
           </div>
 
           {/* Policies */}
@@ -123,19 +121,25 @@ const Footer = () => {
             {/* Social Links */}
             <div className="flex space-x-3 mb-6">
               <a 
-                href="#" 
+                href="https://facebook.com/luckylanedaycare" 
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 bg-background/10 rounded-full flex items-center justify-center hover:bg-rainbow-blue hover:text-white transition-all"
               >
                 <Facebook className="w-5 h-5" />
               </a>
               <a 
-                href="#" 
+                href="https://instagram.com/luckylanedaycare" 
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 bg-background/10 rounded-full flex items-center justify-center hover:bg-rainbow-red hover:text-white transition-all"
               >
                 <Instagram className="w-5 h-5" />
               </a>
               <a 
-                href="#" 
+                href="https://youtube.com/luckylanedaycare" 
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 bg-background/10 rounded-full flex items-center justify-center hover:bg-rainbow-green hover:text-white transition-all"
               >
                 <Youtube className="w-5 h-5" />
@@ -148,11 +152,11 @@ const Footer = () => {
               <div className="space-y-1 text-sm">
                 <div className="flex justify-between">
                   <span className="opacity-80">Monday - Friday</span>
-                  <span>7:00 AM - 7:00 PM</span>
+                  <span>9:00 AM - 5:00 PM</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="opacity-80">Saturday</span>
-                  <span>8:00 AM - 6:00 PM</span>
+                  <span className="text-rainbow-red">Closed</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="opacity-80">Sunday</span>
@@ -161,13 +165,20 @@ const Footer = () => {
               </div>
             </div>
 
-            {/* WhatsApp Contact */}
-            <div className="mt-4">
+            {/* Contact Buttons */}
+            <div className="mt-4 space-y-3">
               <Button 
-                variant="outline" 
-                className="w-full border-background/20 text-background hover:bg-background hover:text-foreground"
+                onClick={() => window.open('https://wa.me/919052943076', '_blank')}
+                className="w-full bg-rainbow-green text-white hover:bg-rainbow-green/90 hover-lift"
               >
                 📱 WhatsApp Us
+              </Button>
+              <Button 
+                onClick={() => setIsAdmissionModalOpen(true)}
+                className="w-full bg-rainbow-blue text-white hover:bg-rainbow-blue/90 hover-lift"
+              >
+                <FileText className="w-4 h-4 mr-2" />
+                Apply Now
               </Button>
             </div>
           </div>
@@ -184,12 +195,16 @@ const Footer = () => {
               <a href="#" className="text-sm opacity-80 hover:opacity-100">Terms of Service</a>
               <div className="flex items-center space-x-2">
                 <div className="w-2 h-2 bg-rainbow-green rounded-full animate-pulse"></div>
-                <span className="text-xs opacity-80">Licensed & Registered</span>
+                <span className="text-xs opacity-80">Trusted & Registered</span>
               </div>
             </div>
           </div>
         </div>
       </div>
+      <AdmissionModal 
+        isOpen={isAdmissionModalOpen} 
+        onClose={() => setIsAdmissionModalOpen(false)} 
+      />
     </footer>
   );
 };

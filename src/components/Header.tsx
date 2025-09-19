@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, X, Phone } from 'lucide-react';
+import { Menu, X, FileText } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import logoImage from '@/assets/logo.png';
 
@@ -7,11 +7,11 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navItems = [
-    { name: 'Home', href: '/' },
+    { name: 'Home', href: '#home' },
     { name: 'About', href: '#about' },
     { name: 'Programs', href: '#programs' },
-    { name: 'Admissions', href: '/admissions' },
     { name: 'Gallery', href: '#gallery' },
+    { name: 'Guidelines', href: '#guidelines' },
     { name: 'Contact', href: '#contact' },
   ];
 
@@ -25,8 +25,7 @@ const Header = () => {
               <img src={logoImage} alt="Lucky Lane Early Childhood Logo" className="w-full h-full object-cover" />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-rainbow">Lucky Lane</h1>
-              <p className="text-sm text-muted-foreground">Early Childhood</p>
+              <h1 className="text-2xl md:text-3xl font-bold text-rainbow">Lucky Lane Early Childhood</h1>
             </div>
           </div>
 
@@ -41,21 +40,20 @@ const Header = () => {
                 {item.name}
               </a>
             ))}
+            <Button
+              onClick={() => {
+                const element = document.querySelector('#admissions');
+                if (element) {
+                  element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+              }}
+              className="bg-rainbow-green hover:bg-rainbow-green/90 text-white font-medium hover:scale-105 transition-all duration-300"
+            >
+              <FileText className="w-4 h-4 mr-2" />
+              Apply Now
+            </Button>
           </nav>
 
-          {/* CTA Button */}
-          <div className="hidden md:flex items-center space-x-4">
-            <Button variant="outline" size="sm" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">
-              <Phone className="w-4 h-4 mr-2" />
-              Call Us
-            </Button>
-            <Button 
-              className="warm-gradient text-white hover-lift"
-              onClick={() => window.location.href = '/admissions'}
-            >
-              Admission Form
-            </Button>
-          </div>
 
           {/* Mobile Menu Button */}
           <button
@@ -80,18 +78,19 @@ const Header = () => {
                   {item.name}
                 </a>
               ))}
-              <div className="pt-3 space-y-2">
-                <Button variant="outline" size="sm" className="w-full border-primary text-primary">
-                  <Phone className="w-4 h-4 mr-2" />
-                  Call Us
-                </Button>
-                <Button 
-                  className="w-full warm-gradient text-white"
-                  onClick={() => window.location.href = '/admissions'}
-                >
-                  Admission Form
-                </Button>
-              </div>
+              <Button
+                onClick={() => {
+                  const element = document.querySelector('#admissions');
+                  if (element) {
+                    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  }
+                  setIsMenuOpen(false);
+                }}
+                className="bg-rainbow-green hover:bg-rainbow-green/90 text-white font-medium mt-4"
+              >
+                <FileText className="w-4 h-4 mr-2" />
+                Apply Now
+              </Button>
             </nav>
           </div>
         )}
