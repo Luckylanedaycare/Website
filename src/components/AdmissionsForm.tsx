@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { User, Calendar, MapPin, Phone, Mail, Send, CheckCircle } from 'lucide-react';
+import { User, Calendar, MapPin, Phone, Send, CheckCircle } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -145,43 +145,11 @@ Submitted via Lucky Lane Website`;
         }, 100);
       }
 
-      // Prepare email content
-      const emailSubject = `New Admission Inquiry - ${formData.fullName}`;
-      const emailBody = `Dear Lucky Lane Team,
-
-A new admission inquiry has been submitted through the website:
-
-Child Details:
-- Name: ${formData.fullName}
-- Date of Birth: ${formData.dateOfBirth}
-- Gender: ${formData.gender}
-
-Parent Details:
-- Father's Name: ${formData.fathersName}
-- Mother's Name: ${formData.mothersName}
-- Contact Number: ${formData.contactNumber}
-- Email: ${formData.email}
-
-Address:
-${formData.address}
-Pincode: ${formData.pincode}
-
-Additional Information:
-${formData.additionalInfo || 'No additional information provided'}
-
-Please contact the family at your earliest convenience.
-
-Best regards,
-Lucky Lane Website`;
-
-      // Open email client
-      const emailUrl = `mailto:sindhura@luckylanedaycare.org?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
-      window.open(emailUrl, '_blank');
 
       setIsSubmitted(true);
       toast({
         title: "Form Submitted Successfully!",
-        description: "WhatsApp opened with your message pre-filled. Just click send! Email also opened as backup.",
+        description: "WhatsApp opened with your message pre-filled. Just click send!",
       });
 
       // Reset form after 3 seconds
@@ -223,8 +191,7 @@ Lucky Lane Website`;
               </div>
               <h2 className="text-2xl font-bold mb-4 text-foreground">Form Submitted Successfully!</h2>
               <p className="text-muted-foreground mb-6">
-                Thank you for your interest in Lucky Lane Early Childhood. We've opened WhatsApp with your message pre-filled - just click send! 
-                Email has also been opened as a backup option.
+                Thank you for your interest in Lucky Lane Early Childhood. We've opened WhatsApp with your message pre-filled - just click send!
               </p>
               
               {/* Manual Copy Button */}

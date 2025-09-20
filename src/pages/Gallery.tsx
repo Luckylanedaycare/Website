@@ -12,40 +12,52 @@ const Gallery = () => {
   // Gallery images - showcasing different aspects of our daycare
   const galleryImages = [
     {
-      src: '/src/assets/hero-children.jpg',
-      alt: 'Children playing and learning together',
-      title: 'Learning Together',
-      description: 'Children engaged in collaborative learning activities'
+      src: '/src/assets/Art & Craft Creative Expression.png',
+      alt: 'Children engaged in various art and craft activities',
+      title: 'Art & Craft Creative Expression',
+      description: 'Children expressing their creativity through painting, drawing, and hands-on craft projects that foster artistic development'
     },
     {
-      src: '/src/assets/children-learning.jpg',
-      alt: 'Children in learning environment',
-      title: 'Active Learning',
-      description: 'Students participating in hands-on educational activities'
+      src: '/src/assets/Building & Construction Play Problem-Solving and Creativity.png',
+      alt: 'Children building with blocks and construction toys',
+      title: 'Building & Construction Play',
+      description: 'Kids developing problem-solving skills and creativity through building blocks, construction toys, and collaborative building activities'
     },
     {
-      src: '/src/assets/family-testimonial.jpg',
-      alt: 'Happy family with children',
-      title: 'Family Moments',
-      description: 'Celebrating special moments with our Lucky Lane families'
+      src: '/src/assets/Music & Movement Expressive Arts and Coordination.png',
+      alt: 'Children participating in music and movement activities',
+      title: 'Music & Movement',
+      description: 'Children exploring expressive arts and improving coordination through music, dance, and movement activities'
     },
     {
-      src: '/src/assets/gallery-1.jpg',
-      alt: 'Creative activities and art projects',
-      title: 'Creative Expression',
-      description: 'Children exploring their artistic and creative potential'
+      src: '/src/assets/Outdoor Learning Nature-Based Activities.png',
+      alt: 'Children learning and playing outdoors in nature',
+      title: 'Outdoor Learning',
+      description: 'Children engaging in nature-based activities and outdoor exploration in our safe and stimulating environment'
     },
     {
-      src: '/src/assets/gallery-2.jpg',
-      alt: 'Outdoor play and physical activities',
-      title: 'Outdoor Adventures',
-      description: 'Fun outdoor activities and fresh air play'
+      src: '/src/assets/Physical Activities Healthy Physical Development.png',
+      alt: 'Children participating in physical activities and active play',
+      title: 'Physical Activities',
+      description: 'Promoting healthy physical development through age-appropriate exercises, active play, and motor skill development'
     },
     {
-      src: '/src/assets/gallery-3.jpg',
-      alt: 'Group activities and social learning',
-      title: 'Team Building',
-      description: 'Building social skills through group activities'
+      src: '/src/assets/Sensory Play Cognitive and Motor Development.png',
+      alt: 'Children engaged in sensory play activities',
+      title: 'Sensory Play',
+      description: 'Multi-sensory activities designed to enhance cognitive and motor development through hands-on exploration'
+    },
+    {
+      src: '/src/assets/Social Skills Communication and Teamwork.png',
+      alt: 'Children working together and developing social skills',
+      title: 'Social Skills',
+      description: 'Group activities that build essential communication, teamwork, and social interaction skills among children'
+    },
+    {
+      src: '/src/assets/Story Time Interactive Storytelling.png',
+      alt: 'Children participating in interactive story time',
+      title: 'Story Time',
+      description: 'Interactive storytelling sessions that spark imagination, language development, and a love for reading'
     }
   ];
 

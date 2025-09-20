@@ -59,29 +59,17 @@ const AdmissionModal = ({ isOpen, onClose }: AdmissionModalProps) => {
 📝 *Additional Information:*
 ${formData.additionalInfo || 'None provided'}
 
-Please contact us for further processing. Thank you!`;
+---
+Submitted via Lucky Lane Website`;
 
       // Open WhatsApp
       const whatsappUrl = `https://wa.me/9052943076?text=${encodeURIComponent(whatsappMessage)}`;
       window.open(whatsappUrl, '_blank');
 
-      // Send email
-      const emailSubject = 'New Admission Application - Lucky Lane Early Childhood';
-      const emailBody = `Dear Lucky Lane Team,
-
-Please find below the admission application details:
-
-${whatsappMessage}
-
-Best regards,
-${formData.fathersName}`;
-
-      const emailUrl = `mailto:lucky.lane.daycare@gmail.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
-      window.open(emailUrl, '_blank');
 
       toast({
         title: "Application Submitted!",
-        description: "Your application has been sent via WhatsApp and email. We'll contact you soon!",
+        description: "Your application has been sent via WhatsApp. We'll contact you soon!",
       });
 
       // Reset form

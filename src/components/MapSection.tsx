@@ -107,7 +107,11 @@ const MapSection = () => {
             {/* Quick Actions */}
             <div className="grid grid-cols-2 gap-4">
               <Button 
-                onClick={() => window.open('https://wa.me/919052943076', '_blank')}
+                onClick={() => {
+                  const message = "Hi! I'm interested in learning more about Lucky Lane Early Childhood. Could you please provide me with more information about your programs and admission process?";
+                  const whatsappUrl = `https://wa.me/919052943076?text=${encodeURIComponent(message)}`;
+                  window.open(whatsappUrl, '_blank');
+                }}
                 className="warm-gradient text-white hover-lift"
               >
                 <MessageCircle className="w-4 h-4 mr-2" />

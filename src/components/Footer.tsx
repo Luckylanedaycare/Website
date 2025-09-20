@@ -121,7 +121,7 @@ const Footer = () => {
             {/* Social Links */}
             <div className="flex space-x-3 mb-6">
               <a 
-                href="https://facebook.com/luckylanedaycare" 
+                href="https://www.facebook.com/profile.php?id=61581258355595" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-background/10 rounded-full flex items-center justify-center hover:bg-rainbow-blue hover:text-white transition-all"
@@ -129,7 +129,7 @@ const Footer = () => {
                 <Facebook className="w-5 h-5" />
               </a>
               <a 
-                href="https://instagram.com/luckylanedaycare" 
+                href="https://www.instagram.com/luckylanedaycare/" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-background/10 rounded-full flex items-center justify-center hover:bg-rainbow-red hover:text-white transition-all"
@@ -137,7 +137,7 @@ const Footer = () => {
                 <Instagram className="w-5 h-5" />
               </a>
               <a 
-                href="https://youtube.com/luckylanedaycare" 
+                href="https://youtube.com/@luckylaneearlychildhood?feature=shared" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-background/10 rounded-full flex items-center justify-center hover:bg-rainbow-green hover:text-white transition-all"
@@ -168,7 +168,11 @@ const Footer = () => {
             {/* Contact Buttons */}
             <div className="mt-4 space-y-3">
               <Button 
-                onClick={() => window.open('https://wa.me/919052943076', '_blank')}
+                onClick={() => {
+                  const message = "Hi! I'm interested in learning more about Lucky Lane Early Childhood. Could you please provide me with more information about your programs and admission process?";
+                  const whatsappUrl = `https://wa.me/919052943076?text=${encodeURIComponent(message)}`;
+                  window.open(whatsappUrl, '_blank');
+                }}
                 className="w-full bg-rainbow-green text-white hover:bg-rainbow-green/90 hover-lift"
               >
                 📱 WhatsApp Us
@@ -188,14 +192,12 @@ const Footer = () => {
         <div className="border-t border-background/20 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-sm opacity-80">
-              © 2024 Lucky Lane Early Childhood. All rights reserved.
+              © 2025 Lucky Lane Early Childhood. All rights reserved.
             </p>
-            <div className="flex items-center space-x-6">
-              <a href="#" className="text-sm opacity-80 hover:opacity-100">Privacy Policy</a>
-              <a href="#" className="text-sm opacity-80 hover:opacity-100">Terms of Service</a>
+            <div className="flex items-center space-x-6 -ml-2">
+              <div className="w-2 h-2 bg-rainbow-green rounded-full animate-pulse"></div>
+              <span className="text-xs opacity-80">Trusted & Registered</span>
               <div className="flex items-center space-x-2">
-                <div className="w-2 h-2 bg-rainbow-green rounded-full animate-pulse"></div>
-                <span className="text-xs opacity-80">Trusted & Registered</span>
               </div>
             </div>
           </div>

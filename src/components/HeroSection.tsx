@@ -50,7 +50,11 @@ const HeroSection = () => {
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 fade-in-delay-4">
               <Button 
-                onClick={() => window.open('https://wa.me/919052943076', '_blank')}
+                onClick={() => {
+                  const message = "Hi! I'm interested in learning more about Lucky Lane Early Childhood. Could you please provide me with more information about your programs and admission process?";
+                  const whatsappUrl = `https://wa.me/919052943076?text=${encodeURIComponent(message)}`;
+                  window.open(whatsappUrl, '_blank');
+                }}
                 size="lg" 
                 className="warm-gradient text-white hover-lift hover-glow group"
               >
