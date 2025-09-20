@@ -138,17 +138,14 @@ const FacilitiesActivitiesSection = () => {
 
   const timetable = [
     { time: '9:00 – 9:30 AM', activity: 'Warm Welcome & Arrival', icon: Sun, color: 'text-rainbow-yellow' },
-    { time: '9:30 – 10:10 AM', activity: 'Engaging Circle Time with Songs & Stories', icon: BookOpen, color: 'text-rainbow-blue' },
+    { time: '9:30 – 10:10 AM', activity: 'Engaging Circle Time with Songs, Rhymes & Stories', icon: BookOpen, color: 'text-rainbow-blue' },
     { time: '10:10 – 10:30 AM', activity: 'Fun Rhymes & Learning Activities (ABC, 123, Colours)', icon: Activity, color: 'text-rainbow-green' },
     { time: '10:30 – 11:00 AM', activity: 'Healthy Snack Time', icon: Coffee, color: 'text-rainbow-orange' },
-    { time: '11:00 – 11:45 AM', activity: 'Creative Play & Art Activities', icon: Paintbrush, color: 'text-rainbow-red' },
-    { time: '11:45 – 12:15 PM', activity: 'Outdoor Play & Physical Activities', icon: Sun, color: 'text-rainbow-yellow' },
-    { time: '12:15 – 1:00 PM', activity: 'Lunch Time', icon: Utensils, color: 'text-rainbow-green' },
-    { time: '1:00 – 2:30 PM', activity: 'Quiet Time & Nap', icon: Moon, color: 'text-rainbow-purple' },
-    { time: '2:30 – 3:00 PM', activity: 'Wake Up & Refresh', icon: Coffee, color: 'text-rainbow-orange' },
-    { time: '3:00 – 3:30 PM', activity: 'Free Play & Social Interaction', icon: Users, color: 'text-rainbow-pink' },
-    { time: '3:30 – 4:00 PM', activity: 'Story Time & Group Activities', icon: BookOpen, color: 'text-rainbow-blue' },
-    { time: '4:00 – 4:30 PM', activity: 'Evening Snack & Preparation for Home', icon: Coffee, color: 'text-rainbow-orange' },
+    { time: '11:00 – 12:30 PM', activity: 'Story Time / Creative Play / Art Activities / Sensory Activities', icon: Paintbrush, color: 'text-rainbow-red' },
+    { time: '12:30 – 1:30 PM', activity: 'Lunch Time', icon: Utensils, color: 'text-rainbow-green' },
+    { time: '1:30 – 3:30 PM', activity: 'Quiet Time & Nap', icon: Moon, color: 'text-rainbow-purple' },
+    { time: '3:30 – 4:15 PM', activity: 'Evening Snack Time', icon: Users, color: 'text-rainbow-pink' },
+    { time: '4:15 – 5:00 PM', activity: 'Outdoor Play or Free Play & Pick Up', icon: BookOpen, color: 'text-rainbow-blue' },
   ];
 
   return (

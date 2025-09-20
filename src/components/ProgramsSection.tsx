@@ -7,7 +7,7 @@ const ProgramsSection = () => {
   const programs = [
     {
       title: 'Day Care Program',
-      ageGroup: '1.5 - 5 years',
+      ageGroup: '1.5 - 4 years',
       timing: '9:00 AM - 5:00 PM (Monday - Friday)',
       description: 'Our Day Care Program offers a vibrant, age-appropriate introduction to early learning, where curious young minds aged 1.5 to 5 years explore through joyful, structured play that sparks creativity and builds social skills.',
       features: [
@@ -22,7 +22,7 @@ const ProgramsSection = () => {
     },
     {
       title: 'Play Group Program',
-      ageGroup: '2 - 5 years',
+      ageGroup: '2 - 4 years',
       timing: '9:00 AM - 5:00 PM (Monday - Friday)',
       description: 'Our Play Group Program is a comprehensive early learning experience designed to nurture social interaction, motor skill development, and creative expression—laying a strong foundation for the next steps in education.',
       features: [
