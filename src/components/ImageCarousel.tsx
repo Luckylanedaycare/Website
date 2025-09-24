@@ -2,54 +2,64 @@ import { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
+// Import images
+import artCraftImg from '@/assets/Art & Craft Creative Expression.jpg';
+import buildingImg from '@/assets/Building & Construction Play Problem-Solving and Creativity.jpg';
+import musicImg from '@/assets/Music & Movement Expressive Arts and Coordination.jpg';
+import outdoorImg from '@/assets/Outdoor Learning Nature-Based Activities.jpg';
+import physicalImg from '@/assets/Physical Activities Healthy Physical Development.jpg';
+import sensoryImg from '@/assets/Sensory Play Cognitive and Motor Development.jpg';
+import socialImg from '@/assets/Social Skills Communication and Teamwork.jpg';
+import storyImg from '@/assets/Story Time Interactive Storytelling.jpg';
+
 const ImageCarousel = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const images = [
     {
-      src: '/src/assets/Art & Craft Creative Expression.jpg',
+      src: artCraftImg,
       alt: 'Children engaged in various art and craft activities',
       title: 'Art & Craft Creative Expression',
       description: 'Children expressing their creativity through painting, drawing, and hands-on craft projects that foster artistic development'
     },
     {
-      src: '/src/assets/Building & Construction Play Problem-Solving and Creativity.jpg',
+      src: buildingImg,
       alt: 'Children building with blocks and construction toys',
       title: 'Building & Construction Play',
       description: 'Kids developing problem-solving skills and creativity through building blocks, construction toys, and collaborative building activities'
     },
     {
-      src: '/src/assets/Music & Movement Expressive Arts and Coordination.jpg',
+      src: musicImg,
       alt: 'Children participating in music and movement activities',
       title: 'Music & Movement',
       description: 'Children exploring expressive arts and improving coordination through music, dance, and movement activities'
     },
     {
-      src: '/src/assets/Outdoor Learning Nature-Based Activities.jpg',
+      src: outdoorImg,
       alt: 'Children learning and playing outdoors in nature',
       title: 'Outdoor Learning',
       description: 'Children engaging in nature-based activities and outdoor exploration in our safe and stimulating environment'
     },
     {
-      src: '/src/assets/Physical Activities Healthy Physical Development.jpg',
+      src: physicalImg,
       alt: 'Children participating in physical activities and active play',
       title: 'Physical Activities',
       description: 'Promoting healthy physical development through age-appropriate exercises, active play, and motor skill development'
     },
     {
-      src: '/src/assets/Sensory Play Cognitive and Motor Development.jpg',
+      src: sensoryImg,
       alt: 'Children engaged in sensory play activities',
       title: 'Sensory Play',
       description: 'Multi-sensory activities designed to enhance cognitive and motor development through hands-on exploration'
     },
     {
-      src: '/src/assets/Social Skills Communication and Teamwork.jpg',
+      src: socialImg,
       alt: 'Children working together and developing social skills',
       title: 'Social Skills',
       description: 'Group activities that build essential communication, teamwork, and social interaction skills among children'
     },
     {
-      src: '/src/assets/Story Time Interactive Storytelling.jpg',
+      src: storyImg,
       alt: 'Children participating in interactive story time',
       title: 'Story Time',
       description: 'Interactive storytelling sessions that spark imagination, language development, and a love for reading'
