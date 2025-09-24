@@ -121,7 +121,7 @@ const Footer = () => {
             {/* Social Links */}
             <div className="flex space-x-3 mb-6">
               <a 
-                href="https://www.facebook.com/profile.php?id=61581258355595" 
+                href="https://www.facebook.com/luckylanedaycare" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-background/10 rounded-full flex items-center justify-center hover:bg-rainbow-blue hover:text-white transition-all"
