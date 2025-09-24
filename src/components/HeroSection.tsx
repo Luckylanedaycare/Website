@@ -61,14 +61,22 @@ const HeroSection = () => {
                 <MessageCircle className="w-5 h-5 mr-2 group-hover:scale-110 transition-transform" />
                 WhatsApp Us
               </Button>
+              <Button 
+                onClick={() => {
+                  // For mobile devices, this will open the phone dialer with the number pre-filled
+                  window.location.href = 'tel:+919052943076';
+                }}
+                size="lg" 
+                variant="outline"
+                className="hover-lift hover-glow group"
+              >
+                <span className="text-lg mr-2 group-hover:scale-110 transition-transform">📞</span>
+                Call Now
+              </Button>
             </div>
 
             {/* Contact Info */}
             <div className="flex items-center space-x-6 pt-4">
-              <div className="text-sm">
-                <p className="font-semibold text-foreground">📞 9052943076</p>
-                <p className="text-muted-foreground">Call us now</p>
-              </div>
               <div className="text-sm">
                 <p className="font-semibold text-foreground">⏰ Monday - Friday</p>
                 <p className="text-muted-foreground">9:00 AM - 5:00 PM</p>

@@ -118,7 +118,10 @@ const MapSection = () => {
                 WhatsApp
               </Button>
               <Button 
-                onClick={() => window.open('tel:9052943076', '_self')}
+                onClick={() => {
+                  // For mobile devices, this will open the phone dialer with the number pre-filled
+                  window.location.href = 'tel:+919052943076';
+                }}
                 variant="outline"
                 className="hover-lift"
               >

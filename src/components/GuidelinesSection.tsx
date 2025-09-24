@@ -78,60 +78,6 @@ const GuidelinesSection = () => {
     ]
   };
 
-  const faqs = [
-    {
-      question: 'What age group of children do you accept?',
-      answer: 'We welcome children from 1.5 years to 5 years, depending on the program (Play Group, Nursery, or Day Care).'
-    },
-    {
-      question: 'What are your operating hours?',
-      answer: 'Our Day Care is open from 9:00 AM to 5:00 PM (Monday to Friday). Play Group sessions usually run in the morning hours.'
-    },
-    {
-      question: 'Do you provide meals and snacks?',
-      answer: 'No, we currently do not provide meals and snacks. Parents are requested to send food and snacks for their child.'
-    },
-    {
-      question: 'How do you ensure the safety of children?',
-      answer: 'We have CCTV surveillance, verified staff, child-safe classrooms, and strict safety protocols in place.'
-    },
-    {
-      question: 'What activities are included in the Play Group?',
-      answer: 'Our Play Group includes storytelling, rhymes, music, dance, art & craft, indoor/outdoor play, and early learning activities to develop social and cognitive skills.'
-    },
-    {
-      question: 'How do you handle emergencies or if a child falls sick?',
-      answer: 'We have a first-aid trained team on-site. In case of illness or injury, parents are immediately informed, and if needed, medical care is arranged.'
-    },
-    {
-      question: 'Can parents visit during the day?',
-      answer: 'Yes, parents are welcome to visit with prior intimation. We maintain an open communication policy to keep parents connected.'
-    },
-    {
-      question: 'What should parents send with their child?',
-      answer: 'Parents are requested to send a water bottle, extra set of clothes, diapers (if required), meals/snacks, and any specific comfort item the child may need.'
-    },
-    {
-      question: 'How do you track the child\'s progress?',
-      answer: 'We share regular updates, monthly reports, and photographs with parents to keep them informed about their child\'s activities and development.'
-    },
-    {
-      question: 'Do you celebrate festivals and events?',
-      answer: 'Yes, we celebrate festivals, birthdays, and special theme days to give children a joyful and culturally rich experience.'
-    },
-    {
-      question: 'How do you handle discipline?',
-      answer: 'We follow a positive discipline approach – encouraging good behavior through guidance, appreciation, and gentle correction (no scolding or punishment).'
-    },
-    {
-      question: 'How are fees structured?',
-      answer: 'Fees depend on the program chosen (Day Care or Play Group) and the hours required. Detailed fee structure is available at our center.'
-    },
-    {
-      question: 'How can I enroll my child?',
-      answer: 'You can contact us at 9052943076 / 9392243076 or visit our center to fill out the admission form and complete registration.'
-    }
-  ];
 
   return (
     <section id="guidelines" className="w-full">
@@ -222,23 +168,6 @@ const GuidelinesSection = () => {
           </div>
         </div>
 
-        {/* FAQ */}
-        <div className="mb-20">
-          <h3 className="text-3xl font-bold text-center mb-12">
-            Frequently Asked <span className="text-rainbow">Questions</span>
-          </h3>
-          
-          <div className="grid md:grid-cols-2 gap-8">
-            {faqs.map((faq, index) => (
-              <Card key={index} className="hover-lift border-0 shadow-lg">
-                <CardContent className="p-8">
-                  <h4 className="font-bold text-lg text-foreground mb-4 leading-tight">{faq.question}</h4>
-                  <p className="text-base text-muted-foreground leading-relaxed">{faq.answer}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );

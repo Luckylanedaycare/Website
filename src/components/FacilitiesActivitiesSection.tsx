@@ -318,41 +318,6 @@ const FacilitiesActivitiesSection = () => {
           </div>
         </div>
 
-        {/* Bottom CTA */}
-        <div className="text-center mt-16">
-          <div className="bg-gradient-to-r from-rainbow-blue/10 via-rainbow-purple/10 to-rainbow-pink/10 rounded-2xl p-8 border-2 border-rainbow-blue/30 hover:border-rainbow-blue/50 hover:shadow-xl transition-all duration-300 relative overflow-hidden">
-            {/* Animated background effect */}
-            <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-rainbow-blue/5 via-rainbow-purple/5 to-rainbow-pink/5 opacity-0 hover:opacity-100 transition-opacity duration-300"></div>
-            <div className="relative z-10">
-              <Sparkles className="w-12 h-12 text-rainbow-purple mx-auto mb-4" />
-              <h3 className="text-2xl font-bold mb-4 text-foreground">
-                Ready to Experience Lucky Lane?
-              </h3>
-              <p className="text-lg text-muted-foreground mb-6 max-w-2xl mx-auto">
-                Join our community of happy families and give your child the best start in life
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button 
-                  onClick={() => {
-                    const element = document.querySelector('#admissions');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }
-                  }}
-                  className="px-8 py-3 bg-rainbow-green text-white font-semibold rounded-xl hover:bg-rainbow-green/90 hover:scale-105 transition-all duration-300 shadow-lg border-2 border-rainbow-green/20 hover:border-rainbow-green/40"
-                >
-                  Apply Now
-                </button>
-                <button 
-                  onClick={() => window.open('https://wa.me/919052943076', '_blank')}
-                  className="px-8 py-3 bg-rainbow-blue text-white font-semibold rounded-xl hover:bg-rainbow-blue/90 hover:scale-105 transition-all duration-300 shadow-lg border-2 border-rainbow-blue/20 hover:border-rainbow-blue/40"
-                >
-                  Contact Us
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );

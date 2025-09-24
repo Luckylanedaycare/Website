@@ -7,49 +7,49 @@ const ImageCarousel = () => {
 
   const images = [
     {
-      src: '/src/assets/Art & Craft Creative Expression.png',
+      src: '/src/assets/Art & Craft Creative Expression.jpg',
       alt: 'Children engaged in various art and craft activities',
       title: 'Art & Craft Creative Expression',
       description: 'Children expressing their creativity through painting, drawing, and hands-on craft projects that foster artistic development'
     },
     {
-      src: '/src/assets/Building & Construction Play Problem-Solving and Creativity.png',
+      src: '/src/assets/Building & Construction Play Problem-Solving and Creativity.jpg',
       alt: 'Children building with blocks and construction toys',
       title: 'Building & Construction Play',
       description: 'Kids developing problem-solving skills and creativity through building blocks, construction toys, and collaborative building activities'
     },
     {
-      src: '/src/assets/Music & Movement Expressive Arts and Coordination.png',
+      src: '/src/assets/Music & Movement Expressive Arts and Coordination.jpg',
       alt: 'Children participating in music and movement activities',
       title: 'Music & Movement',
       description: 'Children exploring expressive arts and improving coordination through music, dance, and movement activities'
     },
     {
-      src: '/src/assets/Outdoor Learning Nature-Based Activities.png',
+      src: '/src/assets/Outdoor Learning Nature-Based Activities.jpg',
       alt: 'Children learning and playing outdoors in nature',
       title: 'Outdoor Learning',
       description: 'Children engaging in nature-based activities and outdoor exploration in our safe and stimulating environment'
     },
     {
-      src: '/src/assets/Physical Activities Healthy Physical Development.png',
+      src: '/src/assets/Physical Activities Healthy Physical Development.jpg',
       alt: 'Children participating in physical activities and active play',
       title: 'Physical Activities',
       description: 'Promoting healthy physical development through age-appropriate exercises, active play, and motor skill development'
     },
     {
-      src: '/src/assets/Sensory Play Cognitive and Motor Development.png',
+      src: '/src/assets/Sensory Play Cognitive and Motor Development.jpg',
       alt: 'Children engaged in sensory play activities',
       title: 'Sensory Play',
       description: 'Multi-sensory activities designed to enhance cognitive and motor development through hands-on exploration'
     },
     {
-      src: '/src/assets/Social Skills Communication and Teamwork.png',
+      src: '/src/assets/Social Skills Communication and Teamwork.jpg',
       alt: 'Children working together and developing social skills',
       title: 'Social Skills',
       description: 'Group activities that build essential communication, teamwork, and social interaction skills among children'
     },
     {
-      src: '/src/assets/Story Time Interactive Storytelling.png',
+      src: '/src/assets/Story Time Interactive Storytelling.jpg',
       alt: 'Children participating in interactive story time',
       title: 'Story Time',
       description: 'Interactive storytelling sessions that spark imagination, language development, and a love for reading'
